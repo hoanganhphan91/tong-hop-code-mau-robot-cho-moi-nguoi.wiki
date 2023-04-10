@@ -1,24 +1,30 @@
 Welcome to the tong-hop-code-mau-robot-cho-moi-nguoi wiki!
 Chào các bạn, với mục tiêu tổ chức các bài giảng một cách có hệ thống và khoa học. Từ nay, tất cả các code mẫu của Robot cho mọi người đều sẽ được sắp xếp tại đây nhé
 
-Chào các bạn, với mục tiêu tổ chức các bài giảng một cách có hệ thống và khoa học. Từ nay, tất cả các code mẫu của Robot cho mọi người đều sẽ được sắp xếp tại đây nhé
 
-Bộ Arduino cơ bản 
-Bộ Arduino cơ bản
+
+
 
 Thư viện
 [Arduino Remote Master](http://www.mediafire.com/file/ytzktwjfefll8ec/Arduino-IRremote-master.zip/file)
-[Dfplayermini](http://www.mediafire.com/file/rk158350z32knx9/Dfplayermini.rar/file)
-[LCDI2C](http://www.mediafire.com/file/t2p7g4rnn7iyika/LiquidCrystal_I2C-master.zip/file)
-[pubsubclient master](http://www.mediafire.com/file/in2tbrx5tw2wfa3/pubsubclient-master.zip/file)
-[AdafritPWMServoDriver](http://www.mediafire.com/file/55kafs5jd58h354/AdafruitPWMServoDriverLibrary-20190205T143820Z-001.zip/file)
-[Relay trên fritzing](https://www.mediafire.com/file/q4dvhs77200sr6v/keyes-relay.fzpz/file)
-[L298 trên fritzing](https://www.mediafire.com/file/r26jdr9r5ncdumy/H-Bridge_with_L298N.fzpz/file)
-[Profile máy in 3d](https://www.mediafire.com/file/adf7gowb6fb95vt/Profile_3D-20191114T040533Z-001.zip/file)
-[Grbl master](http://www.mediafire.com/file/i4pqp3md0c2ejwk/grbl-master.zip/file)
-[Cura 4.0.0, profile, file test nhiệt, start-end code (mới in 3d đừng tải cái này)](http://www.mediafire.com/file/r8a4mxwvlq5di7g/In+3D.rar/file) 
 
- 
+[Dfplayermini](http://www.mediafire.com/file/rk158350z32knx9/Dfplayermini.rar/file)
+
+[LCDI2C](http://www.mediafire.com/file/t2p7g4rnn7iyika/LiquidCrystal_I2C-master.zip/file)
+
+[pubsubclient master](http://www.mediafire.com/file/in2tbrx5tw2wfa3/pubsubclient-master.zip/file)
+
+[AdafritPWMServoDriver](http://www.mediafire.com/file/55kafs5jd58h354/AdafruitPWMServoDriverLibrary-20190205T143820Z-001.zip/file)
+
+[Relay trên fritzing](https://www.mediafire.com/file/q4dvhs77200sr6v/keyes-relay.fzpz/file)
+
+[L298 trên fritzing](https://www.mediafire.com/file/r26jdr9r5ncdumy/H-Bridge_with_L298N.fzpz/file)
+
+[Profile máy in 3d](https://www.mediafire.com/file/adf7gowb6fb95vt/Profile_3D-20191114T040533Z-001.zip/file)
+
+[Grbl master](http://www.mediafire.com/file/i4pqp3md0c2ejwk/grbl-master.zip/file)
+
+[Cura 4.0.0, profile, file test nhiệt, start-end code (mới in 3d đừng tải cái này)](http://www.mediafire.com/file/r8a4mxwvlq5di7g/In+3D.rar/file) 
 
 Mạch và sơ đồ điện
 [Mạch điện robot dò line 5 mắt](http://www.mediafire.com/file/svop5db2da9f9pk/mach_dien_do_line_5_mat.rar/file)
